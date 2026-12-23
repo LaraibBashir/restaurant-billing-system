@@ -2,7 +2,7 @@
 
 **A Python desktop app that takes an order, calculates the bill and keeps a record of it.**
 
-One of my first university projects, written with two classmates for Programming Fundamentals. It turns variables, functions, exceptions and file handling into something a cashier could use.
+A first-semester project, written by a team of three for Programming Fundamentals. It turns variables, functions, exceptions and file handling into something a cashier could use.
 
 **Status:** completed academic project for Programming Fundamentals (SWE-102L), 1st semester.
 
@@ -64,11 +64,9 @@ Run it from the project folder, because images are loaded by relative path. On L
 - The time on the bill is when the window opened, not when the order was placed.
 - The saved record holds the cost before tax and service charge.
 
-## What I would change
+## Possible refactoring
 
-<!-- CONFIRM: drafted from the code, not from your own words. Rewrite in your voice before publishing. -->
-
-A single dictionary of items and prices could generate the labels, the fields and the total in a few lines. At the time I wrote each one out by hand; seeing why that is hard to maintain was the most useful lesson of the project.
+A single dictionary of items and prices could generate the labels, the fields and the total in a few lines. At present each item is written out by hand, so adding one means editing several places.
 
 ## Team
 
